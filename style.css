@@ -1,0 +1,13 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0d0c0a;
+}
+
+.font-serif {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* Custom smooth zoom effect for ultra-realism */
+.img-zoom:hover img {
+    transform: scale(1.06);
+}
